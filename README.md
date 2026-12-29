@@ -1,6 +1,4 @@
-<p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"><img src="assets/banner.svg" alt="Pocket — бюджет для двоих / A shared budget for two" width="100%"></picture>
-</p>
+<p align="center"><img src="assets/axiom-rite.svg" width="100%" alt="AXIOM RITE / Pocket"></p>
 
 <p align="center">
   <a href="#ru">Русский</a> · <a href="#en">English</a> &nbsp; | &nbsp; <a href="#screens">Скриншоты / Screenshots</a> · <a href="https://github.com/FpvPrince">ISHARADJA</a>
@@ -51,13 +49,13 @@ Pocket учитывает аренду, связь и другие счета д
 - Повторяющиеся счета, разовые доходы, цели и копилка.
 
 **Списки**
-- Общий список покупок: отметили купленное, записали сумму чека — трата уже в бюджете.
+- Общий список покупок: отметили купленное, записали сумму чека - трата уже в бюджете.
 - Виш-лист подарков с ценами, картинками и фильтрами.
 - Скрытая копилка на подарок: видна только тому, кто дарит, и не покидает его телефон.
 
 **Telegram-бот**
 - Траты, доходы и покупки обычным сообщением: «12 кофе», «+2350», «купить молоко».
-- Утром напоминает о счетах и зарплате, вечером — записать траты.
+- Утром напоминает о счетах и зарплате, вечером - записать траты.
 - Присылает итоги недели и месяца.
 
 ## Как устроено
@@ -96,3 +94,7 @@ The installable web app works offline and syncs both phones when they reconnect.
 Исходный код не публикуется. Все права на приложение, тексты и изображения защищены.
 
 This repository is a showcase. The source code is private. All rights to the app, text and images are reserved.
+
+---
+
+<p align="center"><a href="https://github.com/FpvPrince">ISHARADJA</a> &nbsp; / &nbsp; <a href="https://datadiver-ru.github.io/">AXIOM RITE</a> &nbsp; / &nbsp; <a href="mailto:isharadja69@gmail.com">isharadja69@gmail.com</a></p>
