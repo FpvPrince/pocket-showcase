@@ -1,15 +1,22 @@
-<p align="center"><img src="screenshots/icon.png" width="96" alt="Логотип Pocket"></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"><img src="assets/banner.svg" alt="Pocket — бюджет для двоих / A shared budget for two" width="100%"></picture>
+</p>
 
-<h1 align="center">Pocket — бюджет для двоих</h1>
+<p align="center">
+  <a href="#ru">Русский</a> · <a href="#en">English</a> &nbsp; | &nbsp; <a href="#screens">Скриншоты / Screenshots</a> · <a href="https://github.com/FpvPrince">ISHARADJA</a>
+</p>
 
-<p align="center">Показывает одну главную цифру: сколько можно потратить сегодня,<br>чтобы денег хватило на все счета до следующей зарплаты.</p>
+<a id="ru"></a>
 
-> Это витрина проекта: описание и скриншоты. Исходный код закрыт.
-> Имена и суммы на скриншотах вымышленные.
+## Сколько можно потратить сегодня?
 
-## Зачем это нужно
+Pocket учитывает аренду, связь и другие счета до следующей зарплаты. Оставшиеся деньги он делит на дни до неё. Вы оба видите один дневной лимит, каждый на своём телефоне.
 
-Обычные приложения показывают, куда деньги уже ушли. Pocket отвечает на другой вопрос: «Можем ли мы сегодня себе это позволить?» Он заранее откладывает деньги на аренду, связь и другие счета, а остаток делит на дни до зарплаты. Бюджет общий: оба видят одно и то же, каждый со своего телефона.
+Например, на двоих осталось 18 000 ₽ на 10 дней. Если за это время нужно оплатить счета на 6 000 ₽, на сегодня у вас **1 200 ₽**.
+
+> Это витрина проекта. Исходный код закрыт. Имена и суммы на скриншотах вымышленные.
+
+<a id="screens"></a>
 
 ## Как выглядит
 
@@ -21,7 +28,7 @@
 |:---:|:---:|:---:|
 | <img src="screenshots/plan.png" width="250" alt="Зарплаты и обязательные счета"> | <img src="screenshots/shopping.png" width="250" alt="Общий список покупок"> | <img src="screenshots/gifts.png" width="250" alt="Виш-лист подарков"> |
 
-На широком экране:
+**На широком экране**
 
 <img src="screenshots/tablet.png" width="780" alt="Календарь и итоги месяца на широком экране">
 
@@ -36,7 +43,7 @@
 - Расчёт на случай, если зарплата задержится.
 
 **Календарь**
-- Траты по дням; забытую трату можно дописать задним числом.
+- Можно посмотреть расходы по дням и добавить забытую трату задним числом.
 - Итоги месяца, сравнение с прошлым месяцем и достижения.
 
 **План**
@@ -62,6 +69,30 @@
 
 **Технологии:** JavaScript, HTML и CSS без фреймворков, PWA, Cloudflare Workers, Cloudflare D1, Telegram Bot API.
 
-## Права
+---
+
+<a id="en"></a>
+
+## How much can we spend today?
+
+Pocket sets aside money for bills due before payday and divides the rest by the number of days left. Both partners see the same daily limit on their own phones.
+
+For example, if you have ₽18,000 for 10 days and ₽6,000 in bills coming up, you can spend **₽1,200 today**.
+
+[View screenshots](#screens) · All names and amounts shown are fictional.
+
+| Feature | How it works |
+| --- | --- |
+| Today | Log a purchase in one line, exclude personal expenses from a shared receipt or spread a large purchase over the days until payday. |
+| Savings | At midnight, 80% of the unused daily allowance goes to savings and 20% to fun money. |
+| Calendar and planning | Review monthly totals, add missed expenses and plan for recurring bills, variable pay or a late paycheck. |
+| Shopping and gifts | Record a grocery receipt from your shared list. A surprise gift fund stays on the giver’s phone. |
+| Telegram | Log expenses and income, add shopping items, get reminders and read weekly and monthly summaries. |
+
+The installable web app works offline and syncs both phones when they reconnect. Pocket uses vanilla JavaScript, HTML and CSS, Cloudflare Workers, D1 and the Telegram Bot API. It stores amounts as whole kopecks.
+
+## Права / Rights
 
 Исходный код не публикуется. Все права на приложение, тексты и изображения защищены.
+
+This repository is a showcase. The source code is private. All rights to the app, text and images are reserved.
