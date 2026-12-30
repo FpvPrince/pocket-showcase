@@ -4,6 +4,8 @@
   <a href="#ru">Русский</a> · <a href="#en">English</a> &nbsp; | &nbsp; <a href="#screens">Скриншоты / Screenshots</a> · <a href="https://github.com/FpvPrince">ISHARADJA</a>
 </p>
 
+[Pocket на сайте AXIOM RITE](https://datadiver-ru.github.io/pocket.html) · [Pocket in English](https://datadiver-ru.github.io/en/pocket.html)
+
 <a id="ru"></a>
 
 ## Сколько можно потратить сегодня?
@@ -26,7 +28,7 @@ Pocket учитывает аренду, связь и другие счета д
 |:---:|:---:|:---:|
 | <img src="screenshots/plan.webp" width="250" alt="Зарплаты и обязательные счета"> | <img src="screenshots/shopping.webp" width="250" alt="Общий список покупок"> | <img src="screenshots/gifts.webp" width="250" alt="Список желаний для подарков"> |
 
-**Фон меняется вместе с временем суток**
+**Фон меняется в течение дня**
 
 | Утро | Вечер | Ночь |
 |:---:|:---:|:---:|
