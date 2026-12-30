@@ -20,25 +20,25 @@ Pocket учитывает аренду, связь и другие счета д
 
 | Сегодня | Календарь | Итоги месяца |
 |:---:|:---:|:---:|
-| <img src="screenshots/today.png" width="250" alt="Лимит на день и запись траты"> | <img src="screenshots/calendar.png" width="250" alt="Траты по дням в календаре"> | <img src="screenshots/month.png" width="250" alt="Итоги месяца и достижения"> |
+| <img src="screenshots/today.webp" width="250" alt="Лимит на день и запись траты"> | <img src="screenshots/calendar.webp" width="250" alt="Траты по дням в календаре"> | <img src="screenshots/month.webp" width="250" alt="Итоги месяца и достижения"> |
 
 | План | Покупки | Подарки |
 |:---:|:---:|:---:|
-| <img src="screenshots/plan.png" width="250" alt="Зарплаты и обязательные счета"> | <img src="screenshots/shopping.png" width="250" alt="Общий список покупок"> | <img src="screenshots/gifts.png" width="250" alt="Список желаний для подарков"> |
+| <img src="screenshots/plan.webp" width="250" alt="Зарплаты и обязательные счета"> | <img src="screenshots/shopping.webp" width="250" alt="Общий список покупок"> | <img src="screenshots/gifts.webp" width="250" alt="Список желаний для подарков"> |
 
 **Фон меняется вместе с временем суток**
 
 | Утро | Вечер | Ночь |
 |:---:|:---:|:---:|
-| <img src="screenshots/morning.png" width="250" alt="Экран «Сегодня» утром"> | <img src="screenshots/evening.png" width="250" alt="Экран «Сегодня» на закате"> | <img src="screenshots/night.png" width="250" alt="Экран «Сегодня» ночью, с луной и звёздами"> |
+| <img src="screenshots/morning.webp" width="250" alt="Экран «Сегодня» утром"> | <img src="screenshots/evening.webp" width="250" alt="Экран «Сегодня» на закате"> | <img src="screenshots/night.webp" width="250" alt="Экран «Сегодня» ночью, с луной и звёздами"> |
 
 **Лимит можно проверить**
 
-<img src="screenshots/why.png" width="250" alt="Окно с расчётом лимита по шагам">
+<img src="screenshots/why.webp" width="250" alt="Окно с расчётом лимита по шагам">
 
 **На широком экране**
 
-<img src="screenshots/tablet.png" width="780" alt="Календарь и итоги месяца на широком экране">
+<img src="screenshots/tablet.webp" width="780" alt="Календарь и итоги месяца на широком экране">
 
 ## Что умеет
 
