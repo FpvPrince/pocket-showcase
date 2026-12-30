@@ -24,7 +24,17 @@ Pocket учитывает аренду, связь и другие счета д
 
 | План | Покупки | Подарки |
 |:---:|:---:|:---:|
-| <img src="screenshots/plan.png" width="250" alt="Зарплаты и обязательные счета"> | <img src="screenshots/shopping.png" width="250" alt="Общий список покупок"> | <img src="screenshots/gifts.png" width="250" alt="Виш-лист подарков"> |
+| <img src="screenshots/plan.png" width="250" alt="Зарплаты и обязательные счета"> | <img src="screenshots/shopping.png" width="250" alt="Общий список покупок"> | <img src="screenshots/gifts.png" width="250" alt="Список желаний для подарков"> |
+
+**Фон меняется вместе с временем суток**
+
+| Утро | Вечер | Ночь |
+|:---:|:---:|:---:|
+| <img src="screenshots/morning.png" width="250" alt="Экран «Сегодня» утром"> | <img src="screenshots/evening.png" width="250" alt="Экран «Сегодня» на закате"> | <img src="screenshots/night.png" width="250" alt="Экран «Сегодня» ночью, с луной и звёздами"> |
+
+**Лимит можно проверить**
+
+<img src="screenshots/why.png" width="250" alt="Окно с расчётом лимита по шагам">
 
 **На широком экране**
 
@@ -34,7 +44,8 @@ Pocket учитывает аренду, связь и другие счета д
 
 **Сегодня**
 - Лимит на день с учётом будущих счетов и даты зарплаты.
-- Запись траты одной строкой: «350 продукты».
+- Кнопка «Как посчитано?» показывает весь расчёт на ваших суммах.
+- Чтобы записать трату, впишите сумму и нажмите категорию. Ошибку можно сразу отменить.
 - Личную часть общего чека можно не считать в бюджет.
 - Крупная покупка не съедает лимит одного дня, а делится на все дни до зарплаты.
 - Остаток дня в полночь сам уходит в копилку (80%) и на развлечения (20%).
@@ -50,8 +61,11 @@ Pocket учитывает аренду, связь и другие счета д
 
 **Списки**
 - Общий список покупок: отметили купленное, записали сумму чека - трата уже в бюджете.
-- Виш-лист подарков с ценами, картинками и фильтрами.
+- Список желаний для подарков с ценами, картинками и фильтрами.
 - Скрытая копилка на подарок: видна только тому, кто дарит, и не покидает его телефон.
+
+**Подсказки**
+- Кнопка «?» объясняет, как пользоваться открытым разделом.
 
 **Telegram-бот**
 - Траты, доходы и покупки обычным сообщением: «12 кофе», «+2350», «купить молоко».
@@ -63,6 +77,7 @@ Pocket учитывает аренду, связь и другие счета д
 - Веб-приложение, которое ставится на экран телефона и работает без интернета.
 - Записи с двух телефонов объединяются, когда появляется связь.
 - Сервер и база работают в облаке, поэтому бот отвечает круглосуточно.
+- Пейзаж на фоне нарисован кодом: свой для утра, дня, вечера и ночи. Блики на стеклянных карточках идут от солнца или луны.
 - Все суммы считаются в копейках целыми числами, без ошибок округления.
 
 **Технологии:** JavaScript, HTML и CSS без фреймворков, PWA, Cloudflare Workers, Cloudflare D1, Telegram Bot API.
@@ -81,11 +96,13 @@ For example, if you have ₽18,000 for 10 days and ₽6,000 in bills coming up, 
 
 | Feature | How it works |
 | --- | --- |
-| Today | Log a purchase in one line, exclude personal expenses from a shared receipt or spread a large purchase over the days until payday. |
+| Today | Enter an amount and tap a category, see exactly how the limit was calculated, exclude personal expenses from a shared receipt or spread a large purchase over the days until payday. |
 | Savings | At midnight, 80% of the unused daily allowance goes to savings and 20% to fun money. |
 | Calendar and planning | Review monthly totals, add missed expenses and plan for recurring bills, variable pay or a late paycheck. |
 | Shopping and gifts | Record a grocery receipt from your shared list. A surprise gift fund stays on the giver’s phone. |
 | Telegram | Log expenses and income, add shopping items, get reminders and read weekly and monthly summaries. |
+
+The background landscape is generated in code and changes from morning to night. Light on the glass cards follows the sun or moon.
 
 The installable web app works offline and syncs both phones when they reconnect. Pocket uses vanilla JavaScript, HTML and CSS, Cloudflare Workers, D1 and the Telegram Bot API. It stores amounts as whole kopecks.
 
